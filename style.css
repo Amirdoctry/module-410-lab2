@@ -1,0 +1,26 @@
+body{
+    background-color: white;   
+}
+h3{
+    /* color: white; */
+    text-align: left;
+    font-family:Verdana;
+}
+h4{
+    /* color:white; */
+    text-align: left;
+    font-family:Verdana;
+}
+p{
+    /* color:white; */
+    text-align: left;
+    font-family:Verdana;
+}
+#grid-container{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-column-gap:20px;
+    grid-row-gap:20px;
+}
+
